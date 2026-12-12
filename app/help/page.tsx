@@ -21,7 +21,6 @@ export default function HelpCentrePage() {
     <main className="helpPage">
       <header className="header">
         <a className="brand" href="/">
-          <img src="/logo.png" alt="" width={35} height={35} />
           DriveInstructor<span>Pro</span>
         </a>
         <nav>
@@ -86,7 +85,6 @@ export default function HelpCentrePage() {
         <div className="footgrid">
           <div>
             <a className="brand" href="/">
-              <img src="/logo.png" alt="" width={35} height={35} />
               DriveInstructor<span>Pro</span>
             </a>
             <p>

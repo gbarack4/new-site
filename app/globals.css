@@ -967,3 +967,50 @@ body.videoOpen>main{filter:blur(14px);transform:scale(1.01);transition:filter .2
 }
 
 /* System status page END */
+
+/* Instructor Hub app download bar */
+.appBar{background:linear-gradient(90deg,#005EFF 0%,#1f7bff 55%,#4aa0ff 100%);color:#fff;border-bottom:1px solid #ffffff22}
+.appBarInner{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:10px max(24px,calc((100vw - 1200px)/2))}
+.appBarCopy{display:flex;align-items:center;gap:12px;min-width:0}
+.appBarIcon{width:38px;height:38px;border-radius:10px;background:#fff;display:grid;place-items:center;flex:none;box-shadow:0 6px 14px #00000026}
+.appBarIcon img{display:block;object-fit:contain}
+.appBarText{display:grid;gap:2px;min-width:0}
+.appBarText b{font-size:14px;font-weight:800;letter-spacing:-.2px}
+.appBarText small{font-size:12px;color:#e3eeff;line-height:1.35}
+.appBarActions{display:flex;align-items:center;gap:10px;margin-right:34px}
+.appBarStore{display:inline-flex;align-items:center;gap:9px;padding:6px 14px 6px 11px;border-radius:10px;background:#0b1c36;color:#fff;border:1px solid #ffffff2e;transition:transform .2s ease,background .2s ease}
+.appBarStore:hover{background:#000;transform:translateY(-1px)}
+.appBarStore svg{width:20px;height:20px;flex:none}
+.appBarStore span{display:grid;line-height:1.1}
+.appBarStore small{font-size:9px;font-weight:600;letter-spacing:.2px;color:#b9c6da}
+.appBarStore b{font-size:13px;font-weight:800;letter-spacing:-.2px}
+.appBarStore.isSoon{opacity:.8;cursor:default}
+.appBarStore.isSoon:hover{background:#0b1c36;transform:none}
+.appBarClose{position:absolute;right:max(14px,calc((100vw - 1200px)/2 - 6px));top:50%;transform:translateY(-50%);width:28px;height:28px;border:0;border-radius:50%;background:#ffffff22;color:#fff;font-size:18px;line-height:1;cursor:pointer}
+.appBarClose:hover{background:#ffffff44}
+@media(max-width:760px){
+  .appBarInner{padding:8px 42px 8px 12px;flex-direction:row;align-items:center;gap:8px}
+  .appBarCopy{flex:1 1 auto;gap:8px}
+  .appBarIcon{width:30px;height:30px;border-radius:8px}
+  .appBarIcon img{width:20px;height:20px}
+  .appBarText b{font-size:12px;line-height:1.2}
+  .appBarText small{display:none}
+  .appBarActions{margin-right:0;gap:6px;flex:none}
+  .appBarStore{gap:6px;padding:6px 9px 6px 8px;border-radius:8px}
+  .appBarStore svg{width:16px;height:16px}
+  .appBarStore small{display:none}
+  .appBarStore b{font-size:11px}
+  .appBarClose{right:8px;top:50%;transform:translateY(-50%);width:24px;height:24px;font-size:16px}
+}
+@media(max-width:400px){
+  .appBarIcon{display:none}
+  .appBarInner{padding-left:10px}
+}
+/* Instructor Hub app download bar END */
+
+/* Rounder header Sign in button */
+.header .button.small{border-radius:14px}
+@media(max-width:760px){
+  .header .button.small{padding:7px 13px;font-size:12px;border-radius:10px;box-shadow:0 5px 12px #005eff44}
+}
+

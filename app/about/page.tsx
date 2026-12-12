@@ -47,7 +47,6 @@ export default function AboutPage() {
     <main className="aboutPage">
       <header className="header">
         <a className="brand" href="/">
-          <img src="/logo.png" alt="" width={35} height={35} />
           DriveInstructor<span>Pro</span>
         </a>
         <nav>
@@ -230,7 +229,6 @@ export default function AboutPage() {
         <div className="footgrid">
           <div>
             <a className="brand" href="/">
-              <img src="/logo.png" alt="" width={35} height={35} />
               DriveInstructor<span>Pro</span>
             </a>
             <p>

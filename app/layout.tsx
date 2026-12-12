@@ -2,6 +2,7 @@ import type {Metadata} from "next";
 import Script from "next/script";
 import "./globals.css";
 import SiteLoader from "./SiteLoader";
+import AppDownloadBar from "./AppDownloadBar";
 
 export const metadata: Metadata = {
   title: "DriveInstructor Pro | Driving School Management Software",
@@ -49,6 +50,7 @@ fbq('track', 'PageView');`}
       </head>
       <body>
         <SiteLoader />
+        <AppDownloadBar />
         {children}
       </body>
     </html>

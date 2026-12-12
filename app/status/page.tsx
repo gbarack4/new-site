@@ -35,7 +35,6 @@ export default function StatusPage() {
     <main className="statusPage">
       <header className="header">
         <a className="brand" href="/">
-          <img src="/logo.png" alt="" width={35} height={35} />
           DriveInstructor<span>Pro</span>
         </a>
         <nav>
@@ -111,7 +110,6 @@ export default function StatusPage() {
         <div className="footgrid">
           <div>
             <a className="brand" href="/">
-              <img src="/logo.png" alt="" width={35} height={35} />
               DriveInstructor<span>Pro</span>
             </a>
             <p>

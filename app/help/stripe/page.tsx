@@ -165,7 +165,6 @@ export default function StripeHelpPage() {
     <main className="helpPage helpDocPage">
       <header className="header">
         <a className="brand" href="/">
-          <img src="/logo.png" alt="" width={35} height={35} />
           DriveInstructor<span>Pro</span>
         </a>
         <nav>
@@ -268,7 +267,6 @@ export default function StripeHelpPage() {
         <div className="footgrid">
           <div>
             <a className="brand" href="/">
-              <img src="/logo.png" alt="" width={35} height={35} />
               DriveInstructor<span>Pro</span>
             </a>
             <p>

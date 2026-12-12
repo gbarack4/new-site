@@ -28,7 +28,6 @@ export default function ContactPage() {
     <main className="contactPage">
       <header className="header">
         <a className="brand" href="/">
-          <img src="/logo.png" alt="" width={35} height={35} />
           DriveInstructor<span>Pro</span>
         </a>
         <nav>
@@ -92,7 +91,6 @@ export default function ContactPage() {
         <div className="footgrid">
           <div>
             <a className="brand" href="/">
-              <img src="/logo.png" alt="" width={35} height={35} />
               DriveInstructor<span>Pro</span>
             </a>
             <p>

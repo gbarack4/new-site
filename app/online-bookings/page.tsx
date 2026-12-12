@@ -26,7 +26,7 @@ const flow=[
 
 export default function OnlineBookingsPage(){
   return <main className="featurePage">
-    <header className="header"><a className="brand" href="/"><img src="/logo.png" alt="" width={35} height={35}/>DriveInstructor<span>Pro</span></a><nav><a href="/">Home</a><a href="/#features">Features</a><a href="/#how">How it works</a><a href="/pricing">Pricing</a><a href="/about">About</a></nav><div className="actions"><a className="button small" href="https://admin.driveinstructor.pro/sign-in">Sign in</a></div></header>
+    <header className="header"><a className="brand" href="/">DriveInstructor<span>Pro</span></a><nav><a href="/">Home</a><a href="/#features">Features</a><a href="/#how">How it works</a><a href="/pricing">Pricing</a><a href="/about">About</a></nav><div className="actions"><a className="button small" href="https://admin.driveinstructor.pro/sign-in">Sign in</a></div></header>
 
     <section className="featureHero">
       <div className="featureHeroCopy">
@@ -132,7 +132,7 @@ export default function OnlineBookingsPage(){
     <footer>
       <div className="footgrid">
         <div>
-          <a className="brand" href="/"><img src="/logo.png" alt="" width={35} height={35}/>DriveInstructor<span>Pro</span></a>
+          <a className="brand" href="/">DriveInstructor<span>Pro</span></a>
           <p>Simple, reliable software that helps driving schools run better and grow with confidence. Bookings, instructors, payments and your website, all in one place.</p>
         </div>
         <div><b>Product</b><a href="/#features">Features</a><a href="/online-bookings">Online bookings</a><a href="/pricing">Pricing</a></div>
