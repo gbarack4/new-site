@@ -82,7 +82,7 @@ export default function AppDownloadBar() {
       <div className="appBarInner">
         <div className="appBarCopy">
           <span className="appBarIcon" aria-hidden="true">
-            <img src="/logo.png" alt="" width={28} height={28} />
+            <img src="/instructor-hub-app-icon.png" alt="" width={38} height={38} />
           </span>
           <span className="appBarText">
             <b>Get Instructor Hub app</b>
